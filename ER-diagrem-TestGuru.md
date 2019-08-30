@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1vzmijD6OMnKfQBH9v2rK3lhsHkEW5LPi/view?usp=sharing)
+![](https://github.com/EfremovEvgeniy/thinknetica/blob/master/basicsruby_part1/image.jpg)
