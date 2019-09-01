@@ -1,1 +1,1 @@
-![](https://github.com/EfremovEvgeniy/thinknetica/blob/master/basicsruby_part1/image.jpg)
+![](https://github.com/EfremovEvgeniy/thinknetica/blob/master/basicsruby_part1/ER.jpg)
